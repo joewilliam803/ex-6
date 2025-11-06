@@ -1,0 +1,28 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Flutter build directories (additional to subfolder .gitignore)
+build/
+.dart_tool/
+.packages
+pubspec.lock  # Optional, but often ignored
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Service account key
+serviceAccountKey.json
